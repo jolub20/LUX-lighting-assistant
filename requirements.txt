@@ -1,6 +1,6 @@
 torch
 torchvision
-numpy
 pillow
-gradio
+numpy
 requests
+gradio==4.19.2
