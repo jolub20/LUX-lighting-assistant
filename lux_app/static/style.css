@@ -1,0 +1,77 @@
+/* Global background */
+body {
+  background: radial-gradient(circle at top center, #171717, #000000 70%);
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Floating glass panels */
+.panel {
+  background: rgba(20, 20, 20, 0.65);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Header title */
+.header-title {
+  font-size: 38px;
+  font-weight: 700;
+  text-align: center;
+  background: linear-gradient(90deg, #ffcc70, #ffdd99, #ffeecc);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+/* Subtle under-title text */
+.header-subtitle {
+  text-align: center;
+  color: #cccccc;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+/* Chatbot box styling */
+.gradio-chatbot {
+  background: rgba(30, 30, 30, 0.8) !important;
+  border-radius: 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Make messages appear from bottom */
+.gradio-chatbot .wrap {
+  display: flex;
+  flex-direction: column-reverse !important;
+}
+
+/* Chat message bubble styles */
+.user-message {
+  background: #4d6dff !important;
+  color: white !important;
+  border-radius: 16px 16px 4px 16px !important;
+}
+
+.bot-message {
+  background: #222 !important;
+  color: #eee !important;
+  border-radius: 16px 16px 16px 4px !important;
+}
+
+/* Glow on buttons */
+button {
+  background: linear-gradient(90deg, #3f3f3f, #1e1e1e) !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(255,255,255,0.07) !important;
+  transition: 0.25s ease-in-out;
+}
+
+button:hover {
+  box-shadow: 0px 0px 15px rgba(255, 206, 100, 0.5) !important;
+}
