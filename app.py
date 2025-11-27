@@ -209,7 +209,7 @@ with gr.Blocks(title="LUX Lighting Advisor (HF)") as demo:
     classifier_context = gr.State("")
     verdict_state = gr.State("")
 
-    chatbot_box = gr.Chatbot(label="LUX Chatbot", type="messages")
+    chatbot_box = gr.Chatbot(label="LUX Chatbot")
 
     with gr.Tab("📸 Lighting Analyzer"):
         img_input = gr.Image(type="pil")
