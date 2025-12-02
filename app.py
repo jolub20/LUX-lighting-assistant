@@ -92,7 +92,6 @@ Whenever classifier context is provided:
 • Give a lighting verdict (underexposed / overexposed / well lit)
 • Explain WHY the lighting looks like that
 • Explain HOW to fix it with detailed steps
-Please remember that this is for beginners so explain everything as though the person does not have prior knowledge of photography and videography
 """
 
 # ============================================================
